@@ -6,7 +6,7 @@ Usually a helpful classmate made a Power Point presentation with pictures of org
 
 ## User account
 
-When you open the *Recognition tests" website for the first time, you will have to register. Afterward you can log in with your username and password whenever you want.
+When you open the *Recognition tests* website for the first time, you will have to register. Afterward you can log in with your username and password whenever you want.
 
 If you want to change your username, password or e-mail address, it is possible to do so on the *Account settings* page. There you can also see your status, number of added pictures, recognized pictures and karma, which you can obtain for actions leading to website improvement.
 
