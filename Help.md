@@ -8,7 +8,7 @@ Usually a helpful classmate made a Power Point presentation with pictures of org
 
 When you open the *Recognition tests" website for the first time, you will have to register. Afterward you can log in with your username and password whenever you want.
 
-Pokud si budete chtít změnit jméno, heslo nebo e-mail, je to možné pod záložkou *Nástavení účtu*. Tam také uvidíte svůj status, počet vámi přidaných obrázků, uhodnutých obrázků a karmu, kterou můžete obdržet za kroky vedoucí ke zlepšení služby.  
+If you want to change your username, password or e-mail address, it is possible on the *Account settings* page. Tam také uvidíte svůj status, počet vámi přidaných obrázků, uhodnutých obrázků a karmu, kterou můžete obdržet za kroky vedoucí ke zlepšení služby.  
 
 ## Funkce
 
