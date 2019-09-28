@@ -4,9 +4,9 @@ Are you familiar with so called *recognition tests*? They are quite common at sc
 
 Usually a helpful classmate made a Power Point presentation with pictures of organisms we were supposed to recognize. It was definitely useful, but the problem was that we learnt the particular pictures rather than the organisms in general. The solution? Presentation with multiple pictures of the same organism. Unfortunately, that meant hours of work for the one classmate. And so we've come up with another idea.
 
-## Uživatelský účet
+## User account
 
-Když webovou aplikaci *Poznávačky* otevřete poprvé, budete se muset zaregistrovat. Poté už se se svým jménem a heslem můžete přihlašovat, kdykoliv se vám zachce. 
+When you open the *Recognition tests" website for the first time, you will have to register. Afterward you can log in with your username and password whenever you want.
 
 Pokud si budete chtít změnit jméno, heslo nebo e-mail, je to možné pod záložkou *Nástavení účtu*. Tam také uvidíte svůj status, počet vámi přidaných obrázků, uhodnutých obrázků a karmu, kterou můžete obdržet za kroky vedoucí ke zlepšení služby.  
 
