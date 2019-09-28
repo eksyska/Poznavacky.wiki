@@ -2,7 +2,7 @@
 
 Are you familiar with so called *recognition tests*? They are quite common at schools here in Czechia, the country I live in. We often have to learn how to recognize animals and plants and we write a test on it. That sound quite easy, doesn't it? However, in the moment, when the number of organisms rises to tens and sometimes even hundreds, it isn't fun anymore and it is necessary to prepare properly if we want to get a good mark.
 
-Usually a helpful classmate made a presentation with pictures of organisms that we were supposed to recognize díky které jsme se mohli učit. Problém byl, že jsme se spíše než rostliny a živočichy naučili konkrétní obrázky a u jiných měli problém. Řešením bylo najít více obrázků daného organismu, obětavý spolužák byl ale v takovém případě zavalen prací na několik hodin. A tak jsme vymysleli ještě jeden způsob.
+Usually a helpful classmate made a Power Point presentation with pictures of organisms we were supposed to recognize. It was definitely useful, but the problem was that we learnt the particular pictures rather than the organisms in general. The solution? Presentation with multiple pictures of the same organism. Unfortunately, that meant hours of work for the one classmate. And so we've come up with another idea.
 
 ## Uživatelský účet
 
