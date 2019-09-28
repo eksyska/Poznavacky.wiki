@@ -10,13 +10,13 @@ When you open the *Recognition tests* website for the first time, you will have 
 
 If you want to change your username, password or e-mail address, it is possible to do so on the *Account settings* page. There you can also see your status, number of added pictures, recognized pictures and karma, which you can obtain for actions leading to website improvement.
 
-## Funkce
+## Features
 
-Webová aplikace na poznávání organismů nabízí tři funkce - přidávání nových obrázků, procházení již přidaných obrázků a testování.
+Web application offers three main features - adding new pictures, viewing already added pictures and testing.
 
-#### Přidávání obrázků
+#### Adding pictures
 
-Přidávat obrázky může každý, a práce s hledáním obrázků se tak rozdělí mezi více lidí. Stačí zvolit požadovaný organismus ze seznamu a kliknutím na jedno tlačítko vyhledat obrázky, z nich pak nějaký vybrat a odkaz na něj zkopírovat do textového pole. Poté uvidíte náhled obrázku a můžete potvrdit jeho uložení.
+Everyone can add pictures so that the work will divide among more people. You choose an organism from the list and by clicking on a button you can browse images on DuckDuckGo search engine. You choose one and copy-paste the link to a text box. After that you will see a preview of the picture and the last thing you'll have to do is to upload it.
 
 #### Učení se
 
