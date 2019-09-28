@@ -20,8 +20,8 @@ Everyone can add pictures so that the work will divide among more people. You ch
 
 #### Learning
 
-If you only want to view pictures, you will utilize the second option. You can choose an organism you are interested in and display all the pictures of it. For easier control WSAD keys can be used.
+If you only want to view pictures, you will utilize the second option. You can choose an organism you are interested in and display all the pictures of it. WSAD keys can be used for easier manipulation.
 
 #### Testing
 
-Zde můžete zjistit, jak dobře dokážete organismy poznat. Aplikace generuje náhodné fotky organismů, vy zadáte název do textového pole a uvidíte, jestli jste poznali dobře, nebo ne.
+Here you can find out how well you can recognize organisms. Application generates random pictures of organisms, you enter the name into the text box and you will see, if you were right or wrong.
