@@ -1,6 +1,6 @@
-## Vznik projektu
+## The beginning of the project
 
-Psaní "poznávaček" na základních i středních školách je vcelku běžná záležitost. Naučit se a poznat různé rostliny a živočichy, to zní jednoduše, v momentě, co se ale jejich počet pohybuje v řádu desítek až stovek už je ale třeba přípravě věnovat nějaký čas. 
+Are you familiar with so called *recognition tests*? They are quite common at schools here in Czechia, the country I live in. We often have to learn how to recognize animals and plants and we write a test on it. That sound quite easy, doesn't it? However, in the moment, when the number of organisms rises to tens and sometimes even hundreds, it isn't fun anymore and it is necessary to prepare properly if we want to get a good mark.
 
 V naší třídě se většinou našel nějaký obětavý spolužák, který z obrázků organismů, které jsme měli umět poznat, vytvořil prezentaci, díky které jsme se mohli učit. Problém byl, že jsme se spíše než rostliny a živočichy naučili konkrétní obrázky a u jiných měli problém. Řešením bylo najít více obrázků daného organismu, obětavý spolužák byl ale v takovém případě zavalen prací na několik hodin. A tak jsme vymysleli ještě jeden způsob.
 
