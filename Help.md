@@ -24,4 +24,4 @@ If you only want to view pictures, you will utilize the second option. You can c
 
 #### Testing
 
-Here you can find out how well you can recognize organisms. Application generates random pictures of organisms, you enter the name into the text box and you will see, if you were right or wrong.
+Here you can find out how well you can recognize organisms. Application generates random pictures of organisms, you enter the name into the text box and you will see if you were right or wrong.
