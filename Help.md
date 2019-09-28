@@ -18,10 +18,10 @@ Web application offers three main features - adding new pictures, viewing alread
 
 Everyone can add pictures so that the work will divide among more people. You choose an organism from the list and by clicking on a button you can browse images on DuckDuckGo search engine. You choose one and copy-paste the link to a text box. After that you will see a preview of the picture and the last thing you'll have to do is to upload it.
 
-#### Učení se
+#### Learning
 
-Pokud si chcete obrázky pouze procházet, využijete druhou možnost. Můžete si vybrat organismus, který vás zajímá, a zobrazit si všechny dostupné fotky s ním. Pro jednodušší ovládání lze používat i klávesy WASD.
+If you only want to view pictures, you will utilize the second option. You can choose an organism you are interested in and display all the pictures of it. For easier control WSAD keys can be used.
 
-#### Testování
+#### Testing
 
 Zde můžete zjistit, jak dobře dokážete organismy poznat. Aplikace generuje náhodné fotky organismů, vy zadáte název do textového pole a uvidíte, jestli jste poznali dobře, nebo ne.
